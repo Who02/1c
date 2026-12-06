@@ -1,0 +1,11 @@
+# Служебные файлы 1С
+*.cf
+*.cfe
+*.epf
+*.erf
+*.log
+*.tmp
+*.e1c
+*.1CD
+.DS_Store
+Thumbs.db
